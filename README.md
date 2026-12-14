@@ -1,3 +1,5 @@
+# NOTE: This is a reference implementation that isn't deployed, and that the live site(dipanshu's portfolio) uses Vercel functions now. It's a side project for me in NestJs
+
 # Portfolio Backend
 
 NestJS backend for Dipanshu Sharma's portfolio. Three features in one API:
